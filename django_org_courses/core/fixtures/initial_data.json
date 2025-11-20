@@ -1,0 +1,124 @@
+[
+  {
+    "model": "core.org",
+    "pk": 1,
+    "fields": {
+      "name": "TechVerse Institute",
+      "address": "123 Innovation Road, San Francisco",
+      "email": "info@techverse.edu",
+      "phone": "555-1111",
+      "created_at": "2025-01-10T09:00:00Z"
+    }
+  },
+  {
+    "model": "core.course",
+    "pk": 1,
+    "fields": {
+      "org": 1,
+      "code": "CSE101",
+      "title": "Introduction to Computer Science",
+      "description": "Basics of algorithms, data structures, and programming.",
+      "duration_weeks": 12,
+      "price": "499.99",
+      "created_at": "2025-01-15T10:00:00Z"
+    }
+  },
+  {
+    "model": "core.semester",
+    "pk": 1,
+    "fields": {
+      "course": 1,
+      "name": "Semester 1 - Spring 2025",
+      "start_date": "2025-02-01",
+      "end_date": "2025-05-30",
+      "created_at": "2025-01-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "core.subject",
+    "pk": 1,
+    "fields": {
+      "course": 1,
+      "semester": 1,
+      "code": "CS101",
+      "title": "Programming Fundamentals",
+      "description": "Python basics, control structures, functions, and OOP.",
+      "credits": "3.0",
+      "created_at": "2025-01-25T09:30:00Z"
+    }
+  },
+  {
+    "model": "core.subject",
+    "pk": 2,
+    "fields": {
+      "course": 1,
+      "semester": 1,
+      "code": "CS102",
+      "title": "Data Structures",
+      "description": "Lists, stacks, queues, trees, and graphs.",
+      "credits": "4.0",
+      "created_at": "2025-01-26T09:30:00Z"
+    }
+  },
+  {
+    "model": "core.faculty",
+    "pk": 1,
+    "fields": {
+      "org": 1,
+      "first_name": "Alice",
+      "last_name": "Johnson",
+      "email": "alice@techverse.edu",
+      "phone": "555-2222",
+      "hire_date": "2023-06-15",
+      "created_at": "2025-01-28T08:00:00Z"
+    }
+  },
+  {
+    "model": "core.student",
+    "pk": 1,
+    "fields": {
+      "org": 1,
+      "first_name": "Ravi",
+      "last_name": "Kumar",
+      "email": "ravi.kumar@example.com",
+      "phone": "555-3333",
+      "enrollment_date": "2025-02-01",
+      "created_at": "2025-02-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "core.student",
+    "pk": 2,
+    "fields": {
+      "org": 1,
+      "first_name": "Emily",
+      "last_name": "Carter",
+      "email": "emily.carter@example.com",
+      "phone": "555-4444",
+      "enrollment_date": "2025-02-02",
+      "created_at": "2025-02-02T10:00:00Z"
+    }
+  },
+  {
+    "model": "core.enrollment",
+    "pk": 1,
+    "fields": {
+      "student": 1,
+      "course": 1,
+      "semester": 1,
+      "enrolled_on": "2025-02-03",
+      "active": true
+    }
+  },
+  {
+    "model": "core.mark",
+    "pk": 1,
+    "fields": {
+      "enrollment": 1,
+      "subject": 1,
+      "mark": "88.00",
+      "max_mark": "100.00",
+      "created_at": "2025-03-20T09:00:00Z"
+    }
+  }
+]
